@@ -14,3 +14,12 @@
   });
   var y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();
 })();
+/* Sélecteur de langue : se ferme au clic à l'extérieur, avec Échap ou après un choix. */
+(function () {
+  var m = document.querySelector(".langm");
+  if (!m) return;
+  document.addEventListener("click", function (e) {
+    if (!m.contains(e.target) || e.target.closest("button[data-l]")) m.removeAttribute("open");
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") m.removeAttribute("open"); });
+})();

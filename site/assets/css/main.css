@@ -135,3 +135,10 @@ summary:after{content:"+";font-size:1.4rem;color:var(--blue);font-weight:400;lin
 @keyframes mq{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.mqt{animation:none;width:auto}.mq ul{flex-wrap:wrap}.mq ul[aria-hidden]{display:none}}
 .more h2{margin-bottom:28px}.more article{padding:20px 0;border-top:1px solid var(--line)}.more h3{margin-bottom:8px}.more p{color:var(--muted)}
+/* Barre du haut : annule le style des accordéons FAQ sur la planète et le footer */
+.hdr .langm,.hdr .langm[open]{background:none;border:0;border-radius:0;box-shadow:none;padding:0;margin-bottom:0}
+.hdr .langm summary,.hdr .langm[open] summary{display:block;padding:9px;line-height:0;border-radius:4px}
+.hdr .langm summary:after,.hdr .langm[open] summary:after{content:none}
+.hdr .brand{white-space:nowrap;flex:none}.hdr .wrap{gap:12px}
+.ftr details,.ftr details[open]{background:none;border-width:0 0 1px;border-radius:0;box-shadow:none;padding:0;margin:0}
+@media(max-width:420px){.hdr .brand{font-size:1.05rem;gap:8px}.hdr .menu:before{width:28px}}
