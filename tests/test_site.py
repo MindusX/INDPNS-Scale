@@ -7,7 +7,7 @@ def read(p): return pathlib.Path(p).read_text(encoding="utf-8")
 
 class Site(unittest.TestCase):
     def test_pages_exist(self):
-        self.assertEqual({p.name for p in HTML}, {"index.html","legal.html","privacy.html","terms.html","404.html"})
+        self.assertEqual({p.name for p in HTML}, {"index.html","legal.html","privacy.html","terms.html","404.html","models.html","how-it-works.html","eligibility.html","faq.html","about.html"})
 
     def test_local_links_and_assets_exist(self):
         for p in HTML:

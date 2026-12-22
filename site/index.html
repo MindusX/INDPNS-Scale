@@ -16,18 +16,16 @@
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
-<header class="hdr"><div class="wrap">
-  <a class="brand" href="/" aria-label="INDPNS Scale"><img src="/assets/brand/mark.svg" alt="" width="32" height="32"><span>INDPNS <b>Scale</b></span></a>
-  <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav class="nav" id="nav" aria-label="Main">
-    <a href="/#models" data-i18n="nav.models">Models</a><a href="/#how" data-i18n="nav.how">How it works</a><a href="/#criteria" data-i18n="nav.criteria">Eligibility</a><a href="/#faq" data-i18n="nav.faq">FAQ</a>
-    <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="fr" aria-pressed="false">FR</button></div>
-    <a class="btn btn-p btn-s nav-cta" href="/#apply" data-i18n="nav.apply">Apply</a>
-  </nav>
+<a class="ann" href="/#apply"><span data-i18n="ann">Launch program open · Apply in two minutes</span> ›</a>
+<header class="hdr" id="top"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/brand/mark.svg" alt="" width="32" height="32"><span>INDPNS <b>Scale</b></span></a>
+<details class="langm"><summary aria-label="Language"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></summary><div class="lang"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="es" aria-pressed="false">Español</button><button type="button" data-l="fr" aria-pressed="false">Français</button><button type="button" data-l="de" aria-pressed="false">Deutsch</button><button type="button" data-l="pt" aria-pressed="false">Português</button><button type="button" data-l="it" aria-pressed="false">Italiano</button><button type="button" data-l="nl" aria-pressed="false">Nederlands</button><button type="button" data-l="ht" aria-pressed="false">Kreyòl ayisyen</button></div></details>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Main"><a href="/models.html" data-i18n="nav.models">Models</a><a href="/how-it-works.html" data-i18n="nav.how">How it works</a><a href="/eligibility.html" data-i18n="nav.criteria">Eligibility</a><a href="/faq.html" data-i18n="nav.faq">FAQ</a><a href="/about.html"><span data-i18n="nav.about">About</span></a><a class="btn btn-p btn-s nav-cta" href="/#apply" data-i18n="nav.apply">Apply</a></nav>
 </div></header>
 <main id="main">
 
-<section class="hero"><div class="wrap">
+<section class="hero"><canvas id="fx" aria-hidden="true"></canvas><div class="wrap">
   <div>
     <span class="eyebrow"><i></i><span data-i18n="hero.eyebrow">Launch program for small businesses</span></span>
     <h1><span data-i18n="hero.h1a">Every leading AI model. One access. </span><em data-i18n="hero.h1b">Free</em><span data-i18n="hero.h1c"> while you launch.</span></h1>
@@ -46,6 +44,7 @@
   </div>
 </div></section>
 
+<section class="sec"><div class="wrap w820"><div class="wf"><h2 data-i18n="wf.h">From application to build</h2><ol><li><b data-i18n="wf0">Apply</b><small data-i18n="wf0d">Tell us about your project</small></li><li><b data-i18n="wf1">Review</b><small data-i18n="wf1d">We check the criteria</small></li><li><b data-i18n="wf2">Get your code</b><small data-i18n="wf2d">Sent by e-mail</small></li><li><b data-i18n="wf3">Activate</b><small data-i18n="wf3d">Inside Mindus Forge</small></li><li><b data-i18n="wf4">Build</b><small data-i18n="wf4d">With the models you need</small></li></ol></div><div class="stats"><div><strong>5+</strong><span data-i18n="stat0">model families</span></div><div><strong>3</strong><span data-i18n="stat1">steps to activation</span></div><div><strong>2 min</strong><span data-i18n="stat2">to apply</span></div><div><strong>0</strong><span data-i18n="stat3">credit card required</span></div></div></div></section>
 <section class="sec" id="models"><div class="wrap">
   <div class="sec-h"><h2 data-i18n="models.h">The models you need, in one place</h2><p data-i18n="models.p">Compare, switch and combine models for each use case, without managing one account and one bill per provider.</p></div>
   <div class="grid g3"><article class="card"><div class="ico" aria-hidden="true">C</div><h3>Claude <small>· Anthropic</small></h3><p data-i18n="m.claude">Careful reasoning, long documents, excellent writing and code.</p><span class="tag" data-i18n="tag.reason">Reasoning</span></article><article class="card"><div class="ico" aria-hidden="true">G</div><h3>ChatGPT <small>· OpenAI</small></h3><p data-i18n="m.chatgpt">Versatile assistant for content, analysis, support and tool use.</p><span class="tag" data-i18n="tag.general">General purpose</span></article><article class="card"><div class="ico" aria-hidden="true">✦</div><h3>Gemini <small>· Google</small></h3><p data-i18n="m.gemini">Multimodal understanding and very long context for documents and data.</p><span class="tag" data-i18n="tag.multi">Multimodal</span></article><article class="card"><div class="ico" aria-hidden="true">⚡</div><h3>Groq</h3><p data-i18n="m.groq">Very fast inference for open models: instant, responsive experiences.</p><span class="tag" data-i18n="tag.speed">Speed</span></article><article class="card"><div class="ico" aria-hidden="true">D</div><h3>DeepSeek</h3><p data-i18n="m.deepseek">Efficient reasoning and coding models at a low running cost.</p><span class="tag" data-i18n="tag.code">Code</span></article><article class="card"><div class="ico" aria-hidden="true">+</div><h3>OpenRouter &amp; more</h3><p data-i18n="m.more">A gateway to many more models so you can compare and switch easily.</p><span class="tag" data-i18n="tag.choice">Choice</span></article></div>
@@ -99,15 +98,16 @@
 <section class="sec pt0"><div class="wrap"><div class="band"><h2 data-i18n="band.h">Ready to launch your business with AI?</h2><a class="btn" href="#apply" data-i18n="band.cta">Apply now</a></div></div></section>
 </main>
 <footer class="ftr"><div class="wrap">
-  <div><a class="brand" href="/"><img src="/assets/brand/mark.svg" alt="" width="28" height="28"><span>INDPNS <b>Scale</b></span></a>
-  <p class="mt12 mw26" data-i18n="ftr.blurb">INDPNS Scale: AI access program for launching businesses, powered by Mindus Forge.</p></div>
-  <div><h4 data-i18n="ftr.program">Program</h4><a href="/#models" data-i18n="nav.models">Models</a><a href="/#how" data-i18n="nav.how">How it works</a><a href="/#apply" data-i18n="nav.apply">Apply</a><a href="/#faq" data-i18n="nav.faq">FAQ</a></div>
-  <div><h4 data-i18n="ftr.legal">Legal</h4><a href="/legal.html" data-i18n="ftr.l1">Legal notice</a><a href="/privacy.html" data-i18n="ftr.l2">Privacy policy</a><a href="/terms.html" data-i18n="ftr.l3">Terms of use</a>
-  <h4 class="mt16" data-i18n="ftr.eco">Ecosystem</h4><a href="https://forge.indpns.com" rel="noopener" data-forge>Mindus Forge</a><a href="https://indpns.com" rel="noopener">INDPNS</a></div>
-  <p class="small">© <span id="year">2026</span> INDPNS. <span data-i18n="ftr.small">Product names such as Claude, ChatGPT, Gemini, Groq and DeepSeek are trademarks of their respective owners.</span></p>
-</div></footer>
+<details><summary data-i18n="ftr.program">Program</summary><a href="/models.html" data-i18n="nav.models">Models</a><a href="/how-it-works.html" data-i18n="nav.how">How it works</a><a href="/eligibility.html" data-i18n="nav.criteria">Eligibility</a><a href="/faq.html" data-i18n="nav.faq">FAQ</a></details>
+<details><summary data-i18n="ftr.eco">Ecosystem</summary><a href="/about.html" data-i18n="nav.about">About</a><a href="https://forge.indpns.com" rel="noopener" data-forge>Mindus Forge</a><a href="https://indpns.com" rel="noopener">INDPNS</a></details>
+<details><summary data-i18n="ftr.legal">Legal</summary><a href="/legal.html" data-i18n="ftr.l1">Legal notice</a><a href="/privacy.html" data-i18n="ftr.l2">Privacy policy</a><a href="/terms.html" data-i18n="ftr.l3">Terms of use</a></details>
+<div class="fcta"><h3 data-i18n="fc.h">Ready to launch your next project?</h3><a class="btn btn-p" href="/#apply" data-i18n="nav.apply">Apply</a></div>
+<p class="small">© <span id="year">2026</span> INDPNS. <span data-i18n="ftr.small">Product names are trademarks of their respective owners.</span></p>
+<a class="btn btn-o btn-s" href="#top">↑ <span data-i18n="top">Back to top</span></a>
+<div class="mark" aria-hidden="true">INDPNS Scale</div></div></footer>
 <script src="/assets/js/config.js"></script>
 <script src="/assets/js/i18n.js"></script>
+<script src="/assets/js/fx.js"></script>
 <script src="/assets/js/main.js"></script>
 <script src="/assets/js/form.js"></script>
 </body>

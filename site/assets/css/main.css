@@ -78,3 +78,15 @@ summary:after{content:"+";font-size:1.4rem;color:var(--blue);font-weight:400;lin
 
 .nav a.nav-cta,.nav a.nav-cta:hover{color:#fff}.nav a.nav-cta:hover{background:var(--blue-d)}.card h3 small{color:var(--muted);font-weight:500;font-size:.8em}
 .mt12{margin-top:12px}.mt16{margin-top:16px}.mt20{margin-top:20px}.mw26{max-width:26em}.pt0{padding-top:0}.w820{max-width:820px}.leadc{margin:12px auto 24px}
+
+/* Forge structure */
+.ann{display:block;text-align:center;padding:10px 12px;background:var(--blue-l);font-weight:600;font-size:.9rem;text-decoration:none}
+.hero{position:relative;padding-top:220px}#fx{position:absolute;inset:0;width:100%;height:420px;pointer-events:none}.hero .wrap{position:relative}
+.langm{position:relative;margin-left:auto;order:2}.langm summary{list-style:none;cursor:pointer;padding:8px}.langm summary::-webkit-details-marker{display:none}
+.hdr .langm .lang{position:absolute;right:0;top:46px;display:flex;flex-direction:column;align-items:stretch;width:200px;max-height:60vh;overflow:auto;border-radius:14px;background:#fff;box-shadow:var(--sh2);padding:6px}.hdr .langm .lang button{text-align:left;padding:10px 12px;font-size:.95rem}
+.menu{order:3;margin-left:0}
+.wf{border:2px solid var(--line);border-radius:12px;padding:24px}.wf ol{padding-left:22px}.wf li{padding:8px 0}.wf li::marker{color:var(--blue);font-weight:700}.wf small{display:block;color:var(--muted)}
+.stats{display:grid;grid-template-columns:1fr 1fr;margin-top:32px}.stats div{border-top:1px solid var(--line);padding:18px 8px}.stats strong{display:block;font-size:2.4rem;color:var(--blue-d)}
+.ftr .wrap{display:block}.ftr details{border-bottom:1px solid var(--line)}.ftr summary{padding:18px 0;font-weight:700;cursor:pointer}.ftr details a{display:block;padding:6px 0}
+.fcta{margin:36px 0;padding:32px 24px;border-radius:24px;border:1px solid #aecbfa;background:var(--blue-xl)}.fcta h3{margin-bottom:18px}
+.mark{margin-top:28px;text-align:center;white-space:nowrap;font-weight:800;font-size:clamp(2.6rem,13vw,9rem);line-height:1.1;color:var(--blue-l)}
